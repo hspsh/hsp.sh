@@ -28,7 +28,7 @@ Ten artykuł ma rozwiązać wątpliwości czym się zajmujemy oraz pomóc Ci wkr
 
 ## Ale co się za tym kryje?
 
-Stowarzyszenie Hackerspace Pomorze tworzy społeczność oraz przestrzeń dla pasjonatów na ulicy Do Studzienki 28 w Gdańsku (w pobliżu wydziału ETI Politechniki Gdańskiej). 
+Stowarzyszenie Hackerspace Pomorze tworzy społeczność oraz przestrzeń dla pasjonatów na ulicy Oliwska 85 w Gdańsku. 
 
 
 Tematyka tradycyjnie pokrywa się z szeroko pojętym IT, Linuxem, programowaniem, Sztuczną Inteligencją, Security, Open Source, Open Hardware, elektroniką oraz "nowoczesnymi" technologiami. W wolnych chwilach rozmawiamy o eksploracji kosmosu, nowinkach z świata nauki czy filozofii. 
@@ -91,8 +91,6 @@ Warte wymienienia są, w losowej kolejności:
 * [Hackerspace Łódź](https://lodz.hackerspace.pl)
 * ["Knyfyrtel" Hackerspace Poznań](https://hspoz.pl/)
 * [Hackerspace Trójmiasto](https://hs3.pl)
-* [FabLab Gdańsk](https://fablab.gdansk.pl/)
-* [FabLab Trójmiasto](https://fablabt.org)
 
 Pełną i aktualną listę hackerspejsów na całym świecie znajdziesz na [Hackerspace Wiki](https://wiki.hackerspaces.org/Poland). Zerknij również na [Wikipedię](https://pl.wikipedia.org/wiki/Hackerspace).
 

@@ -5,9 +5,9 @@ layout: commute
 # odjazdoinator, its final form
 ---
 
-Przystanek tramwajowy Mieszewskiego, 10 minut piechotą.
+Przystanek tramwajowy Nowy Port Zajezdnia, 10 minut piechotą.
 
-Najbliższa SKM to Gdańsk Wrzeszcz i Politechnika.
+Najbliższa SKM to Gdańsk Politechnika, stąd trzeba iść na przystanek tramwajowy Twarda.
 
 Gdzie przypiąć rower?
 

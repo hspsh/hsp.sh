@@ -11,7 +11,7 @@ url: /contact
 
 **Telefon:** [58 717 45 45](tel:587174545)
 
-**Adres:** Do Studzienki 28/6, 80-233 Gdańsk  [9JC6+FG Gdańsk, Polska](https://plus.codes/9F6W9JC6+FG)
+**Adres:** Oliwska 85, 80-542 Gdańsk  [9MXH+W9 Gdańsk, Polska](https://plus.codes/9F6W9MXH+W9)
 
 ---
 
