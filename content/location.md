@@ -6,8 +6,8 @@ menu:
 layout: location
 ---
 
-Do Studzienki 28, 80-233 Gdańsk,  
-[9JC6+FG Gdańsk, Polska](https://plus.codes/9F6W9JC6+FG)
+Oliwska 85, 80-542 Gdańsk,  
+[9MXH+W9 Gdańsk, Polska](https://plus.codes/9F6W9MXH+W9)
 
 W każdy czwartek po 18:00 zapraszamy na dzień otwarty!  
 Nie odpowiada Ci czwartek?  
